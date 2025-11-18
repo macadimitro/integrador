@@ -1,0 +1,1284 @@
+
+body {
+    background-color: beige;
+}
+
+header {
+    background-color: #000000;
+    height: 97px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 80px;
+}
+.logo {
+  height: 65px;
+  padding-right: 1050px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  font-size: 32px;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+nav ul li a::after {
+  content: "🦋";
+  position: absolute;
+  opacity: 0;
+  right: -25px;
+  top: 0;
+  transition: all 0.4s ease;
+}
+
+nav ul li a:hover {
+  color: #BFA77A;
+  transform: scale(1.05);
+}
+
+nav ul li a:hover::after {
+  opacity: 1;
+  right: -35px;
+}
+.hero {
+    background-color: #000000;
+    width: 100%;
+    height: 927px;
+    position: relative;
+}
+.hero img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 45%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+.hero-texto {
+    position: absolute;
+    top: 150px;
+    left: 1000px;
+    max-width: 700px;
+}
+
+.hero-texto h1 {
+    color: #FFFFFF;
+    font-size: 96px;
+    margin-bottom: 20px;
+}
+
+.hero-texto p {
+    color: #FFFFFF;
+    font-size: 36px;
+    line-height: 1.3;
+}
+
+.bloque-beige {
+    background-color: beige;
+    height: 550px;
+    color: #000000;
+}
+
+.bloque-beige h2 {
+    font-size: 96px;
+    margin-top: 100px;
+    margin-left: 100px;
+}
+
+.bloque-beige p {
+    font-size: 36px;
+    color: #333333;
+    margin-top: 60px;
+    margin-left: 100px;
+    margin-right: 1000px;
+}
+.bloque-beige img {
+    width: 600px;
+    position: absolute;
+    top: 1100px;
+    right: 200px;
+}
+.bloque-imagen {
+    background-image: url("../img/mariposaspg.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100%;
+}
+.bloque-imagen h2 {
+    color: #ffffff;
+    font-size: 120px;
+    font-family: 'Italiana', serif;
+    text-align: center;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.bloque-beige-chico {
+    position: relative;
+    background-color: beige;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    padding-left: 100px;
+}
+
+.bloque-texto p {
+    font-size: 50px;
+    color: #333333;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.boton-mariposas {
+    background-color: #493971;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 40px;
+    font-size: 30px;
+    font-family: "Trajan Pro", serif;
+    font-weight: 600;
+    margin-top: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.boton-mariposas:hover {
+    background-color: #5d4d9b;
+}
+.mariposa88 {
+    position: absolute;
+    right: 250px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 600px;
+}
+.bloque-imagenplantas {
+ background-image: url("../img/plantas.png");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100%;  
+    position: relative
+}
+
+.bloque-imagenplantas h2 {
+   color: #ffffff;
+    font-size: 120px;
+    font-family: 'Italiana', serif;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    margin: 0;
+}
+.bloque-beige-chico2 {
+    position: relative;
+    background-color: beige;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    padding-left: 100px;
+}
+
+.bloque-texto p {
+    font-size: 50px;
+    color: #333333;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.boton-plantas {
+    background-color: #3B6E58;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 40px;
+    font-size: 30px;
+    font-family: "Trajan Pro", serif;
+    font-weight: 600;
+    margin-top: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.boton-plantas:hover {
+    background-color: #4f8c70;
+}
+.jardin {
+    position: absolute;
+    right: 0;
+    bottom:0;
+    width: 800px;
+}
+.bloque-imageneducacion {
+ background-image: url("../img/educacion.png");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100%;  
+    position: relative
+}
+
+.bloque-imageneducacion h2 {
+   color: #ffffff;
+    font-size: 120px;
+    font-family: 'Italiana', serif;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    margin: 0;
+}
+.bloque-beige-chico3 {
+    position: relative;
+    background-color: beige;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    padding-left: 100px;
+}
+
+.bloque-texto p {
+    font-size: 50px;
+    color: #333333;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.boton-educacion {
+    background-color: #2D8097;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 40px;
+    font-size: 30px;
+    font-family: "Trajan Pro", serif;
+    font-weight: 600;
+    margin-top: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.boton-educacion:hover {
+    background-color: #3ca2ba;
+}
+.computadora {
+    position: absolute;
+    right: 250px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 600px;
+}
+footer {
+  background-color: #000;
+  color: #fff;
+  padding: 25px 75px;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: 30px;
+  line-height: 1.6;
+}
+
+body.contacto-page {
+  background-color: beige !important;
+}
+
+body.contacto-page header {
+  background-color: beige !important;
+  height: 97px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 80px;
+}
+
+body.contacto-page .logo {
+  height: 65px;
+  padding-right: 1050px;
+}
+
+body.contacto-page nav ul {
+  display: flex;
+  list-style: none;
+  gap: 45px;
+}
+
+body.contacto-page nav ul li a {
+  color: #333333 !important;
+  font-size: 32px;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+body.contacto-page nav ul li a:hover {
+  color: #000000 !important;
+}
+.banner-contacto {
+  background-image: url("../img/CONTACTOPG.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+  width: 100%;
+  position: relative;
+}
+
+.banner-contacto h1 {
+  color: #ffffff;
+  font-size: 100px;
+  font-family: 'Italiana', serif;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  margin: 0;
+}
+.intro-contacto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.intro-contacto p {
+  color: #333333;
+  font-family: 'Italiana', serif;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.intro-contacto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px 0 30px 0;
+}
+
+.contacto {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0 60px 0;
+}
+
+.form {
+  width: 500px;
+  background-color: beige;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.form li {
+  margin-bottom: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.form label {
+  font-family: 'Italiana', serif;
+  font-size: 27px;
+  color: #333333;
+  margin-bottom: 8px;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 23px;
+  font-family: 'Italiana', serif;
+  color: #333333;
+  background-color: beige;
+  box-sizing: border-box;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+  border-color: #000000;
+}
+
+.acciones {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.acciones button {
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 27px;
+  font-family: 'Italiana', serif;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 500px;
+}
+
+.acciones button:hover {
+  background-color: #333333;
+}
+
+body.mariposas-page {
+  background-color: beige !important;
+}
+
+body.mariposas-page header {
+  background-color: beige !important;
+  height: 97px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 80px;
+}
+
+body.mariposas-page .logo {
+  height: 65px;
+  padding-right: 1050px;
+}
+
+body.mariposas-page nav ul {
+  display: flex;
+  list-style: none;
+  gap: 45px;
+}
+
+body.mariposas-page nav ul li a {
+  color: #333333 !important;
+  font-size: 32px;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+body.mariposas-page nav ul li a:hover {
+  color: #000000 !important;
+}
+.banner-mariposas {
+  background-image: url("../img/mariposaspg.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+  width: 100%;
+  position: relative;
+}
+
+.banner-mariposas h1 {
+  color: #ffffff;
+  font-size: 100px;
+  font-family: 'Italiana', serif;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  margin: 0;
+}
+.intro-mariposas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.intro-mariposas p {
+  color: #333333;
+  font-family: 'Italiana', serif;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.intro-mariposas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px 0 30px 0;
+}
+.mariposas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  padding: 80px 0;
+  background-color: beige;
+  margin-bottom: 60px;
+}
+
+.mariposas h2 {
+  width: 100%;
+  text-align: center;
+  color: #333333;
+  font-family: 'Italiana', serif;
+  font-size: 30px;
+  margin-bottom: 40px;
+}
+
+.tarjeta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: beige;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  padding: 25px 25px; 
+  margin: 0 35px;
+  width: calc(100% - 120px); 
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.2);
+}
+
+.foto-mariposa {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 40px;
+  background-color: beige;
+}
+.info-mariposa {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transform: translateY(-10px);
+}
+.info-mariposa h3 {
+  color: #333333;
+  font-family: 'Italiana', serif;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.info-mariposa p {
+  color: #666666;
+  font-size: 30px;
+  margin-top: 4px;
+  margin-bottom: 15px;
+}
+
+.ver-mas {
+  background-color: #6b5b95;
+  color: #ffffff;
+ border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 20px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+  align-self: flex-start;
+}
+
+.ver-mas:hover {
+  background-color: #4e4376;
+}
+footer {
+  margin-top: 60px;
+}
+
+body.plantas-page {
+  background-color: beige !important;
+}
+
+body.plantas-page header {
+  background-color: beige !important;
+  height: 97px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 80px;
+}
+
+body.plantas-page .logo {
+  height: 65px;
+  padding-right: 1050px;
+}
+
+body.plantas-page nav ul {
+  display: flex;
+  list-style: none;
+  gap: 45px;
+}
+
+body.plantas-page nav ul li a {
+  color: #333333 !important;
+  font-size: 32px;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+body.plantas-page nav ul li a:hover {
+  color: #000000 !important;
+}
+.banner-plantas {
+  background-image: url("../img/plantas.png");
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+  width: 100%;
+  position: relative;
+}
+
+.banner-plantas h1 {
+  color: #ffffff;
+  font-size: 100px;
+  font-family: 'Italiana', serif;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  margin: 0;
+}
+.intro-plantas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.intro-plantas p {
+  color: #333333;
+  font-family: 'Italiana', serif;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.intro-plantas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px 0 30px 0;
+}
+
+.plantas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  padding: 80px 0;
+  background-color: beige;
+  margin-bottom: 60px;
+}
+
+.plantas h2 {
+  width: 100%;
+  text-align: center;
+  color: #333333;
+  font-family: 'Italiana', serif;
+  font-size: 30px;
+  margin-bottom: 40px;
+}
+
+.tarjeta-planta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: beige;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  padding: 25px 25px; 
+  margin: 0 35px;
+  width: calc(100% - 120px); 
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-planta:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.2);
+}
+
+.foto-planta {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 40px;
+  background-color: beige;
+}
+
+.info-planta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transform: translateY(-10px);
+}
+
+.info-planta h3 {
+  color: #333333;
+  font-family: 'Italiana', serif;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.info-planta p {
+  color: #666666;
+  font-size: 30px;
+  margin-top: 4px;
+  margin-bottom: 15px;
+}
+
+.boton-planta {
+  background-color: #4d8b52;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 20px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+  align-self: flex-start;
+}
+
+.boton-planta:hover {
+  background-color: #3a6b3e;
+}
+
+body.educacion-page {
+  background-color: beige !important;
+}
+
+body.educacion-page header {
+  background-color: beige !important;
+  height: 97px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 80px;
+}
+
+body.educacion-page .logo {
+  height: 65px;
+  padding-right: 1050px;
+}
+
+body.educacion-page nav ul {
+  display: flex;
+  list-style: none;
+  gap: 45px;
+}
+
+body.educacion-page nav ul li a {
+  color: #333333 !important;
+  font-size: 32px;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+body.educacion-page nav ul li a:hover {
+  color: #000000 !important;
+}
+.banner-educacion {
+  background-image: url("../img/educacion.png");
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+  width: 100%;
+  position: relative;
+}
+
+.banner-educacion h1 {
+  color: #ffffff;
+  font-size: 100px;
+  font-family: 'Italiana', serif;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  margin: 0;
+}
+.intro-educacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.intro-educacion p {
+  color: #333333;
+  font-family: 'Italiana', serif;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.intro-educacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px 0 30px 0;
+}
+
+.educacion {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px 30px;
+  padding: 120px 80px;
+  background-color: beige;
+  justify-items: center;
+  margin-bottom: 100px;
+}
+
+.tarjeta-educacion {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+}
+
+.tarjeta-educacion h3 {
+  font-family: 'Italiana', serif;
+  font-size: 44px;
+  color: #333333;
+  margin-bottom: 25px;
+}
+
+.tarjeta-educacion img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: filter 0.4s ease, transform 0.4s ease;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta-educacion img:hover {
+  filter: brightness(1.45);
+  transform: scale(1.03);
+}
+
+.tarjeta-educacion p {
+  font-size: 30px;
+  color: #666666;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+.intro-educacion {
+  margin-bottom: 0px !important;
+  padding-bottom: 0px !important;
+}
+
+.educacion {
+  margin-top: 10px !important;
+  padding-top: 0px !important;
+}
+
+.detalle-mariposa {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: beige;
+  padding: 40px 100px; 
+  margin-top: -30px; 
+}
+
+
+.detalle-mariposa h2 {
+  font-family: 'Italiana', serif;
+  color: #333333;
+  font-size: 48px;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.contenido-mariposa {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 80px;
+}
+
+.foto-mariposa-detalle {
+  width: 700px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.15);
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+.info-mariposa-detalle {
+  max-width: 700px;
+  text-align: left;
+}
+
+.info-mariposa-detalle p {
+  color: #666666;
+  font-size: 30px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.detalle-asclepias {
+ display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: beige;
+  padding: 40px 100px; 
+  margin-top: -30px; 
+}
+
+.detalle-asclepias h2 {
+  font-family: 'Italiana', serif;
+  color: #333333;
+  font-size: 48px;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.contenido-asclepias {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 80px;
+}
+
+.contenido-asclepias img {
+ width: 700px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.15);
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+.info-asclepias {
+  max-width: 700px;
+  text-align: left;
+}
+
+.info-asclepias p {
+  color: #666666;
+  font-size: 30px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* ----- PÁGINA EN CONSTRUCCIÓN ----- */
+
+body.construccion-page {
+    background-color: beige;
+}
+
+.logo-header {
+    
+    height: 65px;
+    padding-right: 1050px;
+}
+
+.contenedor-construccion-simple {
+    text-align: center;
+    padding: 60px 20px; 
+}
+
+.contenedor-construccion-simple h1 {
+    font-family: 'Italiana', serif;
+    font-size: 60px; 
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+.frase-metamor {
+    font-size: 30px; 
+    color: #666666;
+    margin-bottom: 50px;
+    line-height: 1.5;
+    font-family: 'Georgia', serif;
+}
+
+.img-construccion {
+    width: 500px;     
+    max-width: 95%;
+    display: block;
+    margin: 0 auto;
+}
+
+
+body.construccionjardin-page {
+    background-color: beige;
+}
+
+.logo-header {
+    
+    height: 65px;
+    padding-right: 1050px;
+}
+
+.contenedor-construccion-simple {
+    text-align: center;
+    padding: 60px 20px; 
+}
+
+.contenedor-construccion-simple h1 {
+    font-family: 'Italiana', serif;
+    font-size: 60px; 
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+.frase-jardin {
+    font-size: 30px; 
+    color: #666666;
+    margin-bottom: 50px;
+    line-height: 1.5;
+    font-family: 'Georgia', serif;
+}
+
+.img-construccionjardin {
+    width: 500px;     
+    max-width: 95%;
+    display: block;
+    margin: 0 auto;
+}
+
+
+body.construccionciclo-page {
+    background-color: beige;
+}
+
+.logo-header {
+    
+    height: 65px;
+    padding-right: 1050px;
+}
+
+.contenedor-construccion-simple {
+    text-align: center;
+    padding: 60px 20px; 
+}
+
+.contenedor-construccion-simple h1 {
+    font-family: 'Italiana', serif;
+    font-size: 60px; 
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+.frase-construccion {
+    font-size: 30px; 
+    color: #666666;
+    margin-bottom: 50px;
+    line-height: 1.5;
+    font-family: 'Georgia', serif;
+}
+
+.img-construccion {
+    width: 500px;     
+    max-width: 95%;
+    display: block;
+    margin: 0 auto;
+}
+
+.body-construccion {
+    background-color: beige;
+}
+
+.construccion {
+    text-align: center;
+    padding: 60px 20px; 
+}
+
+.construccion h1 {
+   font-family: 'Italiana', serif;
+    font-size: 60px; 
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+.construccion p {
+     font-size: 30px; 
+    color: #666666;
+    margin-bottom: 50px;
+    line-height: 1.5;
+    font-family: 'Georgia', serif;
+}
+
+.img-construccion {
+    width: 620px;     
+    max-width: 95%;
+    display: block;
+    margin: 0 auto;
+}
+
+
+.body-construccion {
+    background-color: beige;
+}
+
+.construccion {
+    text-align: center;
+    padding-top: 40px;
+    margin-bottom: 90px;
+}
+
+.construccion h1 {
+    font-family: 'Italiana', serif;
+    font-size: 50px;
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+.construccion p {
+    font-size: 30px; 
+    color: #666666;
+    margin-bottom: 50px;
+    line-height: 1.5;
+    font-family: 'Georgia', serif;
+}
+
+.img-construccionanato {
+    width: 520px;
+    max-width: 95%;
+    display: block;
+    margin: -80px auto 10px;
+}
+    
+body.construccionanatomia-page section {
+    margin-top: 0px !important;
+}
+
+
+
+@media (max-width: 768px) {
+
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.7rem; }
+    h3 { font-size: 1.4rem; }
+    p  { font-size: 1rem; }
+
+
+    section {
+        padding: 20px;
+    }
+
+
+    .contenedor,
+    .bloque-beige-chico,
+    .bloque-beige-chico2,
+    .bloque-beige-chico3,
+    .bloque-texto {
+        flex-direction: column !important;
+        text-align: center;
+        gap: 20px;
+    }
+
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+    .hero img {
+        max-height: 300px;
+        object-fit: contain;
+    }
+
+
+    a.boton-mariposas,
+    a.boton-plantas,
+    a.boton-educacion {
+        display: inline-block;
+        width: 85%;
+        text-align: center;
+        margin: 0 auto;
+    }
+}
